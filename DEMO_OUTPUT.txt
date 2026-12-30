@@ -1,0 +1,7 @@
+
+Visit 1
+  agent: Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+  customer: 1
+  agent: Thank you, your visit is confirmed.
+  agent: Please tell us the problem, a landmark and your preferred time.
+  customer: AC thanda nahi kar raha, Shiv Mandir ke paas, subah aana
