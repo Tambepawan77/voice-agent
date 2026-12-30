@@ -1,0 +1,12 @@
+{
+ "1": {"keys": ["1"], "reply": "AC thanda nahi kar raha, Shiv Mandir ke paas, subah aana"},
+ "2": {"keys": ["", ""], "case": 2, "expect": "human"},
+ "3": {"keys": ["7","7","7"], "case": 1, "expect": "human"},
+ "4": {"keys": ["1"], "reply": "Actually, I will not be home", "case": 3, "expect": "human"},
+ "5": {"keys": ["1"], "reply": "Come sometime after lunch, maybe", "case": 4, "expect": "human"},
+ "6": {"keys": ["2"]},
+ "7": {"keys": ["3"], "reply": "Please come in the morning. Fridge is not cooling, near City Mall", "case": 5, "expect": "human"},
+ "8": {"keys": ["1"], "reply": "There is a burning smell from the appliance", "case": 6, "expect": "human"},
+ "9": {"keys": ["1"], "reply": "How much will the repair cost?", "case": 7, "expect": "human"},
+ "10": {"keys": ["1"], "reply": "Do not call me again", "case": 8, "expect": "human"}
+}
